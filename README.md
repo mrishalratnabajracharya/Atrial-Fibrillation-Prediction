@@ -37,7 +37,7 @@ Reasonable for most patients, but risk was overestimated in the highest-risk gro
 
 A history of AF, age and history of exertional angina ranked highest. These are associations, not causes.
 
-## A problem I found and fixed
+## A leakage problem and its correction
 An early version included patients whose admission ECG already showed AF episodes. This leaked information about the outcome, so I removed them and reran the analysis. The test data had already been viewed once, so the final test scores should be read with caution.
 
 ## Limitations
