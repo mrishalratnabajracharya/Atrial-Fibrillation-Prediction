@@ -19,13 +19,14 @@ After removing patients with AF recorded on the admission ECG: **1,587 patients,
 ## Results
 | Time point | Model | CV AUROC | Test AUROC | PR-AUC | Brier |
 |---|---|---|---|---|---|
-| Admission | Logistic regression | 0.68 | 0.68 | 0.24 | ADD |
-| Admission | Random forest | 0.67 | 0.64 | 0.15 | ADD |
-| 72 hours | Logistic regression | 0.67 | 0.70 | 0.27 | ADD |
-| 72 hours | Random forest | 0.67 | 0.66 | 0.19 | ADD |
+| Admission | Logistic regression | 0.68 | 0.68 | 0.24 | 0.078 |
+| Admission | Random forest | 0.67 | 0.64 | 0.15 | 0.079 |
+| 72 hours | Logistic regression | 0.67 | 0.70 | 0.27 | 0.078 |
+| 72 hours | Random forest | 0.67 | 0.66 | 0.19 | 0.078 |
 
 The models showed modest discrimination. 72-hour information did not clearly improve performance.
 
+Brier scores were only slightly better than giving every patient the average AF risk (about 0.080), so the predicted probabilities add limited value.
 ## Calibration (admission, logistic regression)
 ![Calibration](calibration.png)
 
